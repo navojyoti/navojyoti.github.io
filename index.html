@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Navojyoti Sarkar</title>
+<meta name="description" content="Navojyoti Sarkar, M.Sc. student in Physics at KUET, Bangladesh. Spinel ferrites, XRD and Rietveld refinement, impedance spectroscopy, Python data analysis.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Navojyoti Sarkar">
+<meta property="og:description" content="M.Sc. student in Physics at KUET, Bangladesh. PhD aspirant in condensed matter physics, materials science and magnetic materials.">
+<meta property="og:url" content="https://navojyoti.github.io/">
+<meta property="og:image" content="https://navojyoti.github.io/preview.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;
+--bg:#fff;--ink:#2a3a57;--soft:#5a6a86;--head:#1450c8;--deep:#1450c8;
+--btn:#fff;--main:#1450c8;--field:#e4f1ff;--mist:#f2f8ff;--line:#d9e6f5;
+--zn:#a2a39b;--fe:#c07c12;--oxy:#f01410;--serif:"Times New Roman",Tinos,Times,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18.5px/1.55 var(--serif);overflow-x:clip}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:focus-visible{outline:3px solid var(--deep);outline-offset:3px;border-radius:4px}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-family:var(--serif);font-weight:700;letter-spacing:0}
+h1{font-size:clamp(36px,4.2vw,54px);line-height:1.04}
+h2{font-size:clamp(27px,3vw,35px);line-height:1.15}
+h3{font-size:19.5px;line-height:1.4;font-weight:700}
+.w{max-width:1160px;margin:auto;padding-inline:max(5vw,18px)}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:4px 24px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:12px 0;font-size:17px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+header{background:var(--bg)}h1,h2{color:var(--head)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:20px 48px;align-items:center;padding-block:40px 10px}
+.id{display:grid;grid-template-columns:auto minmax(0,1fr);gap:26px;align-items:center}
+.id img{display:block;width:clamp(116px,14vw,172px);height:auto;border-radius:16px;border:1px solid var(--line)}
+.id p{color:var(--soft);margin-top:10px;line-height:1.45}
+.lead{font-size:clamp(18px,1.9vw,21px);line-height:1.5;margin-top:26px;max-width:36em}
+.act{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:24px}
+.btn{background:var(--main);color:var(--btn);padding:11px 22px;border-radius:10px;text-decoration:none;font-weight:700}
+#cell{display:block;width:100%;aspect-ratio:1;touch-action:pan-y;cursor:grab}
+#xrd{display:block;width:100%;height:190px;margin-top:10px;touch-action:pan-y}#xrd:focus-visible{outline:2px solid var(--deep)}.xr{padding-bottom:36px}
+details{margin-top:26px}summary{cursor:pointer;font-weight:700;color:var(--head);padding:8px 0;width:max-content}details .facts{margin-top:14px}
+header figcaption{font-size:15.5px;line-height:1.45;color:var(--soft);text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips li{background:var(--mist);color:var(--head);font-weight:500;padding:8px 15px;border-radius:8px}.open{margin-top:24px}
+section{padding-block:clamp(40px,5vw,68px);border-top:1px solid var(--line)}
+.mist{background:var(--mist);border:0}.mist+section{border:0}
+.two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8.4fr);gap:20px 40px}
+.txt{display:grid;gap:16px;max-width:42em}
+.soft{color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px}
+.facts p,.facts dd{color:var(--soft);font-size:17.5px;line-height:1.5;margin-top:3px}dt{font-weight:700}
+.rows{display:grid;gap:26px}
+.rows li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:3px 24px}
+.rows time{color:var(--deep);font-weight:500}.rows p{margin-top:3px}
+.up{gap:12px}.up li{line-height:1.5}.up p{margin:0}
+.cert h3{font-size:18.5px}.cert p{font-size:16.5px}
+#contact{background:var(--field);border:0}
+.mail{display:inline-block;font:700 clamp(18px,3.2vw,32px)/1.2 var(--serif);margin:18px 0 16px;overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px}
+footer{background:var(--field);color:var(--soft);padding-bottom:26px;font-size:15.5px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr);padding-top:18px}#cell{width:min(100%,280px);margin:auto}}
+@media(max-width:560px){.id{gap:16px}.id img{width:104px}h1{font-size:33px}.id p{font-size:16.5px;margin-top:6px}.facts{grid-template-columns:minmax(0,1fr)}.rows li{grid-template-columns:minmax(0,1fr)}.up{gap:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="w"><a href="#about">About</a><a href="#research">Research</a><a href="#education">Education</a><a href="#conferences">Conferences</a><a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#references">References</a><a href="#contact">Contact</a></div></nav>
+<header><div class="w"><div class="hero">
+<div><div class="id"><img src="data:image/webp;base64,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" width="172" height="172" alt="Portrait of Navojyoti Sarkar"><div><h1>Navojyoti Sarkar</h1><p>M.Sc. student in Physics, Khulna University of Engineering &amp; Technology (KUET), Bangladesh</p></div></div>
+<p class="lead">PhD aspirant in condensed matter physics, materials science and magnetic materials.</p>
+<div class="act"><a class="btn" href="mailto:sarkarnavojyoti1998@gmail.com">Email me</a><a href="https://orcid.org/0009-0005-8486-3018">ORCID</a><a href="https://github.com/navojyoti">GitHub</a><a href="https://www.linkedin.com/in/navojyoti-sarkar">LinkedIn</a></div></div>
+<figure><svg id="cell" viewBox="-86 -86 172 172" role="img" aria-label="Rotatable model of the spinel unit cell"></svg><figcaption>ZnFe₂O₄ spinel: Zn grey, Fe golden brown, O red.<br>Drag to rotate.</figcaption></figure></div>
+<figure class="xr"><svg id="xrd" tabindex="0" role="img" aria-label="Calculated powder X-ray diffraction pattern of zinc ferrite. Peaks: 111, 220, 311 (strongest, near 35.2 degrees), 222, 400, 422, 511, 440. Use the arrow keys to step through them."></svg>
+<figcaption>Powder XRD pattern of ZnFe₂O₄ spinel (Cu Kα₁, a = 8.441 Å), calculated, not measured data. Point at a peak to see its (hkl).</figcaption></figure>
+</div></header>
+<main>
+<section id="about"><div class="w two"><h2>About</h2><div class="txt">
+<p>I am an M.Sc. student in Physics (Solid State Physics) at Khulna University of Engineering &amp; Technology (KUET), Bangladesh.</p>
+<p>In the lab, I work with X-ray diffraction and Rietveld refinement (FullProf), SEM-EDS, FTIR and impedance/dielectric measurements. I use Python and Origin for data analysis and plotting.</p>
+<p>I am now looking for PhD opportunities in condensed matter physics and materials science, where I can combine experimental work with data analysis.</p>
+</div></div></section>
+<section id="research"><div class="w two"><h2>Research</h2><div class="txt"><div><h3>M.Sc. Research Student, Department of Physics, KUET</h3><p class="soft">Jan 2025 - present</p></div><p>I work on spinel ferrite ceramics prepared by the solid-state reaction method. Supervisor: Prof. Dr. Md. Alamgir Hossain.</p></div></div></section>
+<section id="interests"><div class="w two"><h2>Research interests</h2><div><ul class="chips"><li>Materials Science</li><li>Condensed Matter Physics</li><li>Solid State Physics</li><li>Magnetic Materials</li><li>Functional Oxides</li><li>Electronic Ceramics</li></ul><p class="open"><strong>Also open to:</strong> Multiferroics, Energy Materials, Sensor Materials, Thin Films, Nanomaterials, Spintronics</p></div></div></section>
+<section id="updates" class="mist"><div class="w two"><h2>Updates</h2><ul class="rows up"><li><time>Oct 2026</time><p>Completed online training on applied pXRD Rietveld refinement (CACR, India)</p></li><li><time>Aug 2026</time><p>Completed online training on computational characterization of materials (CACR, India)</p></li><li><time>Apr 2026</time><p>Presented a poster at the International Conference on Physics 2026, University of Dhaka</p></li><li><time>Mar 2026</time><p>Completed online trainings on Rietveld refinement and on DFT computations (CACR, India)</p></li><li><time>Dec 2025</time><p>Gave an oral presentation at ICAP-2025, SUST, Sylhet</p></li></ul></div></section>
+<section id="education"><div class="w two"><h2>Education</h2><ul class="rows">
+<li><time>Jan 2025 - present</time><div><h3>M.Sc. in Physics</h3><p>Khulna University of Engineering &amp; Technology (KUET)</p><p class="soft">Specialization: Solid State Physics</p></div></li>
+<li><time>2018 - 2023</time><div><h3>B.Sc. in Physics</h3><p>National University, Bangladesh</p></div></li>
+</ul></div></section>
+<section id="conferences"><div class="w two"><h2>Conferences</h2><ul class="rows">
+<li><time>9-11 Apr 2026</time><div><h3>Effect of Nd³⁺ Doping on the Crystal Structure, Morphological Characteristics, Magnetic Behavior, And Dielectric Response of Zinc Ferrites Synthesized Via the Solid State Reaction Route for High Frequency Device Applications</h3><p>Poster (PP-138), International Conference on Physics 2026. Bangladesh Physical Society, University of Dhaka</p><p class="soft">Navojyoti Sarkar, Rifat Zannat, Md. Alamgir Hossain</p></div></li>
+<li><time>17-18 Dec 2025</time><div><h3>Structural, morphological, magnetic and dielectric properties of Nd³⁺-doped zinc ferrites using conventional solid state reaction technique for high frequency applications</h3><p>Oral presentation, International Conference on Advances in Physics-2025 (ICAP-2025). Shahjalal University of Science and Technology (SUST), Sylhet</p><p class="soft">Navojyoti Sarkar, Rifat Zannat, Md. Alamgir Hossain</p></div></li>
+</ul></div></section>
+<section id="certificates"><div class="w two"><h2>Certificates</h2><div><ul class="facts cert">
+<li><h3>Applied pXRD Rietveld Refinement of Functional Materials (FullProf)</h3><p>Centre for Advanced Computational Research (CACR), India. Online training, Oct 2026. ID 2026/RRD-A/W/1/21</p></li>
+<li><h3>Rietveld Refinement of X-Ray Diffraction Data (FullProf)</h3><p>CACR, India. Online training, Mar 2026. ID 2025/RRD/W/1/56</p></li>
+<li><h3>Computational Characterization of Materials (Quantum ESPRESSO &amp; BURAI)</h3><p>CACR, India. Online training, Aug 2026. ID 2026/CCM/W/1/74</p></li>
+<li><h3>Density Functional Theory Computations of Advanced Materials (Quantum ESPRESSO, BURAI, VESTA)</h3><p>CACR, India. Online training, Mar 2026. ID 2025/DFT-M/W/1/23</p></li>
+<li><h3>Python for Data Science, AI &amp; Development</h3><p>IBM, Sep 2025. ID MWO2UG7NHL5I</p></li>
+</ul><details><summary>Show 4 more</summary><ul class="facts cert">
+<li><h3>Data Visualization with Python</h3><p>IBM, Sep 2025. ID RJTLZGJEBXEY</p></li>
+<li><h3>Research Publication Explained: Process, Impact, and Practice</h3><p>ResearchOrbit, Sep 2025</p></li>
+<li><h3>Stanford University's Code in Place</h3><p>Code in Place, Jun 2025</p></li>
+<li><h3>Basic Programming with Python</h3><p>Enhancing Digital Government &amp; Economy (EDGE) Project, Feb 2025. ID EDGE-DSTS-132-7765-00007</p></li>
+</ul></details></div></div></section>
+<section id="skills"><div class="w two"><h2>Skills</h2><dl class="facts">
+<div><dt>Materials preparation</dt><dd>Solid-state reaction, sintering, ferrite ceramics</dd></div>
+<div><dt>Characterization</dt><dd>X-ray diffraction, Rietveld refinement, SEM, FTIR, impedance analyzer</dd></div>
+<div><dt>Data analysis</dt><dd>Python (data analysis and plotting), Origin, FullProf</dd></div>
+<div><dt>Languages</dt><dd>Bengali (native), English (professional working proficiency)</dd></div>
+</dl></div></section>
+<section id="references" class="mist"><div class="w two"><h2>References</h2><div><h3>Prof. Dr. Md. Alamgir Hossain</h3><p>M.Sc. thesis supervisor. Department of Physics, Khulna University of Engineering &amp; Technology (KUET), Bangladesh</p><p class="soft">Contact details on request</p></div></div></section>
+<section id="contact"><div class="w"><h2>Contact</h2>
+<a class="mail" href="mailto:sarkarnavojyoti1998@gmail.com">sarkarnavojyoti1998@gmail.com</a>
+<p class="links"><a href="https://orcid.org/0009-0005-8486-3018">ORCID</a><a href="https://github.com/navojyoti">GitHub</a><a href="https://www.linkedin.com/in/navojyoti-sarkar">LinkedIn</a><span>Khulna, Bangladesh</span></p></div></section>
+</main>
+<footer><div class="w">© 2026 Navojyoti Sarkar</div></footer>
+<script>
+{
+// Ideal spinel cell (Fd-3m, origin at -3m, oxygen u = 1/4). Coordinates in eighths of the cell edge.
+const svg=document.getElementById('cell'),F=[[0,0,0],[0,4,4],[4,0,4],[4,4,0]];
+const site=(base,step)=>{const s=new Map();for(const b of base)for(const f of F){const p=b.map((v,i)=>(v+f[i])%8);
+ for(const x of p[0]?[p[0]]:[0,8])for(const y of p[1]?[p[1]]:[0,8])for(const z of p[2]?[p[2]]:[0,8])s.set([x,y,z]+'',[x,y,z])}return[...s.values()]};
+const A=site([[1,1,1],[7,7,7]]),B=site([[4,4,4],[2,6,0],[6,0,2],[0,2,6]]),O=[];
+for(let x=0;x<9;x+=2)for(let y=0;y<9;y+=2)for(let z=0;z<9;z+=2)if((x+y+z)/2%2)O.push([x,y,z]);
+const near=(p,d)=>O.filter(o=>Math.abs(Math.hypot(o[0]-p[0],o[1]-p[1],o[2]-p[2])-d)<.01);
+const tets=A.map(a=>[a,near(a,Math.sqrt(3))]),octs=B.map(b=>[b,near(b,2)]).filter(o=>o[1].length===6),bonds=B.flatMap(b=>near(b,2).map(o=>[b,o]));
+const tri=v=>v.flatMap((a,i)=>v.slice(i+1).flatMap((b,j)=>v.slice(i+j+2).map(c=>[a,b,c])));
+const opp=(a,b,c)=>a.every((v,i)=>v+b[i]===2*c[i]);
+const edges=[];for(const a of[0,8])for(const b of[0,8])edges.push([[0,a,b],[8,a,b]],[[a,0,b],[a,8,b]],[[a,b,0],[a,b,8]]);
+let ry=.42,rx=.3;
+const pr=p=>{const[x,y,z]=p.map(v=>v-4),X=x*Math.cos(ry)+z*Math.sin(ry),Z=z*Math.cos(ry)-x*Math.sin(ry),
+ Y=y*Math.cos(rx)-Z*Math.sin(rx),D=Z*Math.cos(rx)+y*Math.sin(rx),k=13.2*(1+D/60);return[X*k,-Y*k,D]};
+const n=v=>v.toFixed(1),line=(a,b,w,o)=>`<line x1="${n(a[0])}" y1="${n(a[1])}" x2="${n(b[0])}" y2="${n(b[1])}" stroke="var(--ink)" stroke-width="${w}" opacity="${o}"/>`;
+const ball=(p,r,c)=>{const q=pr(p),s=r*(1+q[2]/40);return[q[2]+.3,`<g opacity="${n(.72+q[2]/22)}"><circle cx="${n(q[0])}" cy="${n(q[1])}" r="${n(s)}" fill="var(${c})" stroke="var(--ink)" stroke-width=".5"/><circle cx="${n(q[0]-s*.3)}" cy="${n(q[1]-s*.35)}" r="${n(s*.28)}" fill="#fff" opacity=".55"/></g>`]};
+const draw=()=>{const L=[];
+ for(const[a,b]of edges){const p=pr(a),q=pr(b);L.push([(p[2]+q[2])/2-.5,line(p,q,.7,.55)])}
+ for(const[a,b]of bonds){const p=pr(a),q=pr(b);L.push([(p[2]+q[2])/2,line(p,q,.8,.3)])}
+ // each face is lit from the upper left; its normal points away from the central cation
+ const face=(c,t,col,op)=>{const q=t.map(pr),o=pr(c),m=[0,1,2].map(k=>(q[0][k]+q[1][k]+q[2][k])/3-o[k]),z=m[2]*13,l=Math.hypot(m[0],m[1],z),u=(-m[0]*.45-m[1]*.6+z*.66)/l;
+  L.push([(q[0][2]+q[1][2]+q[2][2])/3,`<polygon points="${q.map(p=>n(p[0])+','+n(p[1])).join(' ')}" fill="color-mix(in srgb,var(${col}),${u>0?'#fff':'#3a2a10'} ${Math.round(Math.abs(u)*34)}%)" fill-opacity="${op}" stroke="#fff" stroke-width=".5" stroke-linejoin="round"/>`])};
+ for(const[c,v]of tets)for(const t of tri(v))face(c,t,'--zn',.8);
+ for(const[c,v]of octs)for(const t of tri(v))if(!opp(t[0],t[1],c)&&!opp(t[0],t[2],c)&&!opp(t[1],t[2],c))face(c,t,'--fe',.62);
+ for(const a of A)L.push(ball(a,4.4,'--zn'));for(const b of B)L.push(ball(b,4.4,'--fe'));for(const o of O)L.push(ball(o,3,'--oxy'));
+ svg.innerHTML=L.sort((a,b)=>a[0]-b[0]).map(e=>e[1]).join('')};
+draw();
+let last=null;
+svg.addEventListener('pointerdown',e=>{last=[e.clientX,e.clientY];svg.setPointerCapture(e.pointerId)});
+svg.addEventListener('pointermove',e=>{if(!last)return;ry+=(e.clientX-last[0])/140;rx=Math.max(-1.2,Math.min(1.2,rx+(e.clientY-last[1])/140));last=[e.clientX,e.clientY];draw()});
+for(const t of['pointerup','pointercancel'])svg.addEventListener(t,()=>last=null);
+// ZnFe2O4, Fd-3m, a = 8.441 A, u = 0.2605, Cu K-alpha1: [2-theta, relative intensity, hkl], from pymatgen's XRDCalculator.
+const peaks=[[18.19,4.5,'111'],[29.92,35.5,'220'],[35.23,100,'311'],[36.86,7.4,'222'],[42.82,13.9,'400'],[53.11,12.7,'422'],[56.61,36.3,'511'],[62.16,43.1,'440']];
+const xr=document.getElementById('xrd');let sel=2;
+const px=t=>(t-15)/55*(xr.clientWidth-8)+4;
+const drawX=()=>{const W=xr.clientWidth,H=xr.clientHeight,b=H-24,Y=i=>b-i/100*(b-34);let d='';
+ for(let t=15;t<=70;t+=.05){let i=0;for(const p of peaks)i+=p[1]/(1+((t-p[0])/.16)**2);d+=(d?'L':'M')+px(t).toFixed(1)+','+Y(i).toFixed(1)}
+ const p=peaks[sel],x=px(p[0]),y=Y(p[1]),tx=Math.max(70,Math.min(W-70,x));
+ let g=`<path d="${d}L${px(70)},${b}L${px(15)},${b}Z" fill="var(--field)"/><path d="${d}" fill="none" stroke="var(--head)" stroke-width="1.8" stroke-linejoin="round"/><line x1="0" x2="${W}" y1="${b+1}" y2="${b+1}" stroke="var(--soft)" opacity=".5"/>`;
+ g+=`<circle cx="${x}" cy="${y}" r="4.5" fill="var(--main)" stroke="var(--deep)" stroke-width="1.5"/><text x="${tx}" y="${y-13}" text-anchor="middle" font-size="17" font-weight="700" fill="var(--ink)">(${p[2]}) at ${p[0].toFixed(1)}°</text>`;
+ for(let t=20;t<70;t+=10)g+=`<text x="${px(t)}" y="${H-5}" text-anchor="middle" font-size="15" fill="var(--soft)">${t}°${t===20?' 2θ':''}</text>`;
+ xr.innerHTML=g};
+const pick=e=>{const x=e.clientX-xr.getBoundingClientRect().left;let k=0;peaks.forEach((p,i)=>{if(Math.abs(px(p[0])-x)<Math.abs(px(peaks[k][0])-x))k=i});if(k!==sel){sel=k;drawX()}};
+xr.addEventListener('pointermove',pick);xr.addEventListener('pointerdown',pick);
+xr.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();sel=(sel+d+peaks.length)%peaks.length;drawX()});
+const ro=new ResizeObserver(drawX);ro.observe(xr);drawX();
+}
+</script>
+</body>
+</html>
